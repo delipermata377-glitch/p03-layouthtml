@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Deli</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 25px;
+            background-color: #f5f5f5;
+        }
+
+        header, nav, article, aside, footer {
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+
+        header {
+            background-color: #d9e8f5;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 20px;
+        }
+
+        main {
+            display: flex;
+            gap: 15px;
+        }
+
+        article {
+            background-color: white;
+            width: 70%;
+        }
+
+        aside {
+            background-color: white;
+            width: 30%;
+        }
+
+        .foto-profil {
+            width: 150px;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .galeri img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            margin: 5px;
+        }
+
+        video {
+            width: 100%;
+        }
+
+        footer {
+            background-color: #d9e8f5;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Profil Pribadi</h1>
+    <p>Mahasiswa Teknik Informatika</p>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="layout.html">Layout</a>
+    <a href="profile.html">Profil</a>
+</nav>
+
+<main>
+
+    <article>
+        <h2>Deli Permata Sari</h2>
+
+        <img src="C:\Users\user\OneDrive\Dokumen\p03_layout_web\img\WhatsApp Image 2026-12-13 at 20.45.49 (1).jpeg"
+             alt="Foto Deli"
+             class="foto-profil">
+
+        <h3>Biodata</h3>
+        <p>Nama: Deli Permata Sari</p>
+        <p>Status: Mahasiswa</p>
+        <p>Program Studi: Teknik Informatika</p>
+        <p>Perguruan Tinggi: STT Nurul Fikri</p>
+
+        <h3>Deskripsi Diri</h3>
+
+        <p>
+            Saya adalah mahasiswa Teknik Informatika yang memiliki
+            semangat untuk terus belajar dan mengembangkan kemampuan
+            di bidang teknologi informasi. Saya senang mempelajari
+            hal baru dan berusaha menjadi pribadi yang mandiri,
+            disiplin, serta bertanggung jawab.
+        </p>
+
+        <p>
+            Saya memiliki ketertarikan dalam analisis data dan
+            pengembangan teknologi. Saya berharap ilmu yang saya
+            pelajari dapat bermanfaat bagi diri sendiri dan orang lain.
+        </p>
+
+        <h3>Video</h3>
+        <video controls>
+            <source src="C:\Users\user\OneDrive\Dokumen\p03_layout_web\img\video\WhatsApp Video 2026-12-13 at 20.45.47.mp4" type="video/mp4">
+        </video>
+
+        <h3>Koleksi Foto</h3>
+
+        <div class="galeri">
+            <img src="C:\Users\user\OneDrive\Dokumen\p03_layout_web\img\WhatsApp Image 2026-12-13 at 20.45.41.jpeg" alt="Foto 1">
+            <img src="C:\Users\user\OneDrive\Dokumen\p03_layout_web\img\WhatsApp Image 2026-12-13 at 20.45.48 (1).jpeg" alt="Foto 2">
+            <img src="C:\Users\user\OneDrive\Dokumen\p03_layout_web\img\WhatsApp Image 2026-12-13 at 20.45.49.jpeg" alt="Foto 3">
+        </div>
+
+        <h3>Download File</h3>
+        <a href="biodata.pdf" download>Download Biodata</a>
+
+    </article>
+
+    <aside>
+        <h3>Informasi</h3>
+        <p>Mahasiswa STT Nurul Fikri</p>
+        <p>Teknik Informatika</p>
+    </aside>
+
+</main>
+
+<footer>
+    <p>Copyright 2026 - Deli Permata Sari</p>
+</footer>
+
+</body>
+</html>
